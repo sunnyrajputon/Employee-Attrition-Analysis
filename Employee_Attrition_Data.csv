@@ -1,0 +1,6 @@
+EmployeeID,Age,MonthlyIncome,DistanceFromHome,Attrition
+1,29,30000,5,Yes
+2,35,45000,20,No
+3,41,60000,15,No
+4,28,28000,3,Yes
+5,32,35000,12,No
